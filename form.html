@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form – Maksym Mushta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">About Me</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="form.html" class="active">Form</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="stats.html">Stats</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="center-content">
+    <h1>Get in Touch</h1>
+    <p class="tagline">Fill in the form below to contact me.</p>
+
+    <section class="form-flex-wrapper">
+        <div class="form-info">
+            <h2>Why contact me?</h2>
+            <p>I’m always happy to hear about new projects, collaborations or questions about
+               my course and interests in technology.</p>
+            <ul>
+                <li>Ask about my CS studies</li>
+                <li>Suggest a project idea</li>
+                <li>Give feedback on this website</li>
+            </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="form-row">
+                <label for="name">Name*</label>
+                <input id="name" name="name" type="text" required minlength="2" maxlength="40">
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email*</label>
+                <input id="email" name="email" type="email" required>
+            </div>
+
+            <div class="form-row">
+                <label for="reason">Reason for contact*</label>
+                <select id="reason" name="reason" required>
+                    <option value="">Please choose…</option>
+                    <option value="project">Project idea</option>
+                    <option value="question">Question about my studies</option>
+                    <option value="feedback">Website feedback</option>
+                </select>
+            </div>
+
+            <fieldset class="form-row">
+                <legend>How did you find this site?</legend>
+                <label><input type="radio" name="source" value="college" required> College / lecturer</label>
+                <label><input type="radio" name="source" value="friend"> Friend</label>
+                <label><input type="radio" name="source" value="search"> Search engine</label>
+            </fieldset>
+
+            <div class="form-row">
+                <label for="experience">Your experience with websites (0–10)</label>
+                <input id="experience" name="experience" type="number" min="0" max="10">
+            </div>
+
+            <div class="form-row">
+                <label for="message">Message*</label>
+                <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+            </div>
+
+            <div class="form-row form-row-inline">
+                <label>
+                    <input type="checkbox" name="updates" value="yes">
+                    Email me occasional updates about my projects
+                </label>
+            </div>
+
+            <div class="form-row">
+                <button type="submit" class="btn-primary">Send Message</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Maksym Mushta</p>
+</footer>
+</body>
+</html>
